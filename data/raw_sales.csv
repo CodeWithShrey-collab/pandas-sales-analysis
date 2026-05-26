@@ -1,0 +1,22 @@
+order_id,customer_name,city,category,product,order_date,quantity,unit_price,discount,payment_mode
+1001,Amit Sharma,Nagpur,Electronics,Laptop,2026-01-05,1,55000,0.10,UPI
+1002,Priya Verma,Mumbai,Fashion,Shoes,05/01/2026,2,2500,0.05,Card
+1003,Rahul Patil,Pune,Grocery,Rice Bag,2026/01/12,3,1200,0,Cash
+1004,Sara Khan,Delhi,Electronics,Headphones,15-01-2026,2,3000,0.15,UPI
+1005,Vikram Rao,Nagpur,Furniture,Chair,2026-02-02,4,1800,0.10,Card
+1006,Neha Joshi,Mumbai,Fashion,T-Shirt,2026-02-10,,800,0.05,UPI
+1007,Amit Sharma,Nagpur,Electronics,Mouse,2026-02-15,2,-600,0,Cash
+1008,Rohan Mehta,Pune,Grocery,Oil Pack,2026-02-18,5,450,,UPI
+1009,Priya Verma,Mumbai,Furniture,Table,2026-03-01,1,7000,0.20,Card
+1010,,Delhi,Fashion,Jeans,2026-03-04,2,1600,0.10,Cash
+1011,Sara Khan,,Electronics,Keyboard,2026-03-07,1,1200,0,UPI
+1012,Vikram Rao,Nagpur,Grocery,Wheat Bag,07 Mar 2026,2,1100,0.05,Card
+1013,Neha Joshi,Mumbai,Fashion,Dress,2026-03-15,1,3500,0.10,UPI
+1014,Rahul Patil,Pune,Electronics,Smartphone,2026-03-20,1,28000,0.12,Card
+1015,Rohan Mehta,Pune,Furniture,Sofa,2026-03-25,1,25000,0.15,UPI
+1015,Rohan Mehta,Pune,Furniture,Sofa,2026-03-25,1,25000,0.15,UPI
+1016,Amit Sharma,Nagpur,Grocery,Sugar Pack,2026-04-02,6,300,0,Cash
+1017,Priya Verma,Mumbai,Electronics,Monitor,2026-04-05,1,12500,0.08,Card
+1018,Sara Khan,Delhi,,Watch,2026-04-10,2,2200,0.10,UPI
+1019,Vikram Rao,Nagpur,Fashion,Jacket,wrong_date,1,4500,0.10,Card
+1020,Neha Joshi,Mumbai,Furniture,Bookshelf,2026-04-20,2,3500,0.10,UPI
